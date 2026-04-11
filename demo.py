@@ -24,7 +24,7 @@ for i in range(10):
 
 s="sarfuddin"
 
-print(s)
+
 
 multi="""this 
 is a multi 
