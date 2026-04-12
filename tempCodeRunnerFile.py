@@ -1,5 +1,1 @@
-print('raiase and shine')
-int x=5;
-int y=5;
-
-print(x+y)
+print(str)
