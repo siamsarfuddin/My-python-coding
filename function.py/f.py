@@ -7,3 +7,4 @@ def factorial(n):
 
 num=5
 print("Factorial of ",num,"=",factorial(num))
+print("well that was the great example of function")
