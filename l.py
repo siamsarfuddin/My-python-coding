@@ -12,3 +12,17 @@ printm()
 result=factorial(5)
 print(result)
 
+#if(5<4):
+    # print("5 is greater than 4")  
+    # print("5 is greater than 4") 
+     ##for i in range(6):
+       #  print(i)  
+for k in reversed(range(4,6)):
+         print(k) 
+u=0;
+while u<5:
+    print("9 is greater than 5")
+    u=u+1;
+
+
+       
