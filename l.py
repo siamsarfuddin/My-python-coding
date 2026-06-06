@@ -24,5 +24,6 @@ while u<5:
     print("9 is greater than 5")
     u=u+1;
 
+'''hei hablu tumin  ekhono subscribe koroni keno tumi ki jano na je tumi '''
 
        
